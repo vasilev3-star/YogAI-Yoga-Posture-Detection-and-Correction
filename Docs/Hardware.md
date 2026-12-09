@@ -37,9 +37,11 @@ Included below is a updated bill of materials necessary for each robot's and yog
 
 
 
+
+
 The schematic below (from [Cirkit Robot Schematic URL](../Hardware/Robot%20Hardware%20Schematic)) diagrams the architecture of each hardware added onto the robot:powerpoint
 
-![](Images/RobotSchematic<img width="1946" height="1919" alt="robot-hardware-documentation" src="https://github.com/user-attachments/assets/8006e22c-0b52-42f2-81f3-7c73e1972566" />.png)
+<img width="1946" height="1919" alt="robot-hardware-documentation" src="https://github.com/user-attachments/assets/108bf438-3dc6-4136-ad66-f52540bd60e7" />
 
 
 
@@ -57,11 +59,19 @@ An assembled robot complete with the updated [3D-printed final casing](../Hardwa
 
 
 
+
+
+
+
+
 An assembled robot complete with the updated systems integrated:
 
 
 
 <img width="301" height="324" alt="Screenshot 2026-12-09 at 3 25 24 PM" src="https://github.com/user-attachments/assets/dacb5063-d4c8-4840-b1c8-bfdb017d35a2" />
+
+
+
 
 
 
