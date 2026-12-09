@@ -37,20 +37,20 @@ Included below is a updated bill of materials necessary for each robot's and yog
 
 
 
-
+<br>
 
 The schematic below (from [Cirkit Robot Schematic URL](../Hardware/Robot%20Hardware%20Schematic)) diagrams the architecture of each hardware added onto the robot:
 
 <img width="1946" height="1919" alt="robot-hardware-documentation" src="https://github.com/user-attachments/assets/108bf438-3dc6-4136-ad66-f52540bd60e7" />
 
-
+<br>
 
 The schematic below (from [Cirkit Camera Schematic URL](../Hardware/Camera%20Hardware%20Schematic)) diagrams the architecture of the camera:
 
 <img width="770" height="746" alt="camera-hardware-documentation" src="https://github.com/user-attachments/assets/18c319e6-c608-4ad5-b5b1-9d606431d44f" />
 
 
-
+<br>
 
 
 An assembled robot complete with the updated [3D-printed final casing](../Hardware/3D%20Case%20Model/RobotCover_final_v11.stl):
@@ -59,7 +59,7 @@ An assembled robot complete with the updated [3D-printed final casing](../Hardwa
 
 
 
-
+<br>
 
 
 
@@ -72,7 +72,7 @@ An assembled robot complete with the updated systems integrated:
 
 
 
-
+<br>
 
 
 
