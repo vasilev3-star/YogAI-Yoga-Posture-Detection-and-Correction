@@ -36,10 +36,12 @@ Included below is a updated bill of materials necessary for each robot's and yog
 | **Total**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |          | \$196.36 |
 
 
+
 The schematic below (from [Cirkit Robot Schematic URL](../Hardware/Robot%20Hardware%20Schematic)) diagrams the architecture of each hardware added onto the robot:powerpoint
 
-![](Images/RobotSchematic<img width="1946" height="1919" alt="robot-hardware-documentation" src="https://github.com/user-attachments/assets/8006e22c-0b52-42f2-81f3-7c73e1972566" />
-.png)
+![](Images/RobotSchematic<img width="1946" height="1919" alt="robot-hardware-documentation" src="https://github.com/user-attachments/assets/8006e22c-0b52-42f2-81f3-7c73e1972566" />.png)
+
+
 
 The schematic below (from [Cirkit Camera Schematic URL](../Hardware/Camera%20Hardware%20Schematic)) diagrams the architecture of the camera:
 
@@ -47,10 +49,22 @@ The schematic below (from [Cirkit Camera Schematic URL](../Hardware/Camera%20Har
 
 
 
+
+
 An assembled robot complete with the updated [3D-printed final casing](../Hardware/3D%20Case%20Model/RobotCover_final_v11.stl):
 
-<img width="566" height="319" alt="Screenshot 2026-12-09 at 11 54 03 AM" src="https://github.com/user-attachments/assets/5e2a009a-46cc-4f0f-b180-702e30c9fa68" />
-                                                                                                                                                                                                                                                                                                                                                                                  
+<img width="566" height="319" alt="Screenshot 2026-12-09 at 11 54 03 AM" src="https://github.com/user-attachments/assets/5e2a009a-46cc-4f0f-b180-702e30c9fa68" />  
+
+
+
+An assembled robot complete with the updated systems integrated:
+
+
+
+<img width="301" height="324" alt="Screenshot 2026-12-09 at 3 25 24 PM" src="https://github.com/user-attachments/assets/dacb5063-d4c8-4840-b1c8-bfdb017d35a2" />
+
+
+
 
 <a href=02-Getting-Started.md>Previous: Getting Started</a>
 
