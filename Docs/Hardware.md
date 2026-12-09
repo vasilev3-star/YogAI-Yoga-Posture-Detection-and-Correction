@@ -66,10 +66,7 @@ An assembled robot complete with the updated systems integrated:
 
 <img width="301" height="324" alt="Screenshot 2026-12-09 at 3 25 24 PM" src="https://github.com/user-attachments/assets/dacb5063-d4c8-4840-b1c8-bfdb017d35a2" />
 
-
-
 <br>
-
 
 
 <a href=02-Getting-Started.md>Previous: Getting Started</a>
