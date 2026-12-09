@@ -4,7 +4,7 @@
 
 When designing the physical side of YogAI, simplicity, flexibility, and affordability were of paramount concern. To study advanced swarm control algorithms requires an adaptable and robust physical foundation; to enable innovation in the software, the hardware had to be compact.
 
-As such, hardware design choices were kept generic and open-source; the goal was to keep attention on what would improve the system, rather than having a simpler design. The result: an remote controlled, fast, and reliable swarm robotics control framework for the advancement of algorithmic research in attaching a camera for detecting yoga poses and giving live feedback.
+As such, hardware design choices were kept generic and open-source; the goal was to keep attention on what would improve the system, rather than having a simpler design. The result: A remote controlled, fast, and reliable swarm robotics control framework for the advancement of algorithmic research in attaching a camera for detecting yoga poses and giving live feedback.
 
 ### Robot
 
@@ -20,7 +20,7 @@ Also a 12V DC wire to connect to a outlet. Both are on the same frequency channe
 
 ### Robot
 
-Included below is a updated bill of materials necessary for each robot's and yoga pose system's construction, followed by a wiring diagram and images of a finished system. Note that the photoresistor is optional, and could be replaced by any sensor relevant to the nature of an experiment for data feedback to the central server.
+Included below is a updated bill of materials necessary for each robot's and yoga pose system's construction, followed by a wiring diagram and images of a finished system. Note that the photo-resistor is optional, and could be replaced by any sensor relevant to the nature of an experiment for data feedback to the central server.
 
 | Item                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Quantity | Price   |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ------- |
@@ -37,20 +37,17 @@ Included below is a updated bill of materials necessary for each robot's and yog
 
 
 
-<br>
 
 The schematic below (from [Cirkit Robot Schematic URL](../Hardware/Robot%20Hardware%20Schematic)) diagrams the architecture of each hardware added onto the robot:
 
 <img width="1946" height="1919" alt="robot-hardware-documentation" src="https://github.com/user-attachments/assets/108bf438-3dc6-4136-ad66-f52540bd60e7" />
 
-<br>
 
 The schematic below (from [Cirkit Camera Schematic URL](../Hardware/Camera%20Hardware%20Schematic)) diagrams the architecture of the camera:
 
 <img width="770" height="746" alt="camera-hardware-documentation" src="https://github.com/user-attachments/assets/18c319e6-c608-4ad5-b5b1-9d606431d44f" />
 
 
-<br>
 
 
 An assembled robot complete with the updated [3D-printed final casing](../Hardware/3D%20Case%20Model/RobotCover_final_v11.stl):
@@ -59,7 +56,6 @@ An assembled robot complete with the updated [3D-printed final casing](../Hardwa
 
 
 
-<br>
 
 
 
@@ -77,5 +73,8 @@ An assembled robot complete with the updated systems integrated:
 
 
 <a href=02-Getting-Started.md>Previous: Getting Started</a>
+
+<br>
+
 
 <a href=04-Software.md>Next: Software</a>
