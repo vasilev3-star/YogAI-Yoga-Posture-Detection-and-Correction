@@ -39,7 +39,7 @@ Included below is a updated bill of materials necessary for each robot's and yog
 
 
 
-The schematic below (from [Cirkit Robot Schematic URL](../Hardware/Robot%20Hardware%20Schematic)) diagrams the architecture of each hardware added onto the robot:powerpoint
+The schematic below (from [Cirkit Robot Schematic URL](../Hardware/Robot%20Hardware%20Schematic)) diagrams the architecture of each hardware added onto the robot:
 
 <img width="1946" height="1919" alt="robot-hardware-documentation" src="https://github.com/user-attachments/assets/108bf438-3dc6-4136-ad66-f52540bd60e7" />
 
