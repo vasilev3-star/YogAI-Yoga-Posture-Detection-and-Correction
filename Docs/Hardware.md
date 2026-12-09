@@ -52,7 +52,10 @@ The schematic below (from [Cirkit Camera Schematic URL](../Hardware/Camera%20Har
 
 An assembled robot complete with the updated [3D-printed final casing](../Hardware/3D%20Case%20Model/RobotCover_final_v11.stl):
 
-<img width="566" height="319" alt="Screenshot 2026-12-09 at 11 54 03 AM" src="https://github.com/user-attachments/assets/5e2a009a-46cc-4f0f-b180-702e30c9fa68" />  
+
+<img width="1024" height="1024" alt="FinalRobotCaseCover" src="https://github.com/user-attachments/assets/e5dc5a13-43f7-4c8a-a1e5-2b9a72626ffa" />
+
+
 
 
 
@@ -68,10 +71,8 @@ An assembled robot complete with the updated systems integrated:
 
 <br>
 
-
 <a href=02-Getting-Started.md>Previous: Getting Started</a>
 
 <br>
-
 
 <a href=04-Software.md>Next: Software</a>
