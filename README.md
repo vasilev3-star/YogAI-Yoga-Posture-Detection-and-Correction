@@ -48,6 +48,8 @@ The system supports four yoga poses:
 - Laptop for posture detection and feedback processing
 - Mobile robotic platform
 
+** Caution of touching transmitter for camera when system is powered, it gets very hot!
+
 ## Software and Technologies
 
 The software is developed primarily in Python using:
